@@ -1,0 +1,521 @@
+{
+  "voice_vi": "vi-VN-HoaiMyNeural",
+  "voice_ja": "ja-JP-NanamiNeural",
+  "rate": "-20%",
+  "pitch": "+0Hz",
+  "note": "Neural TTS pre-generated for personal/family use. See README.md for license notes.",
+  "words": [
+    {
+      "id": "okaasan",
+      "topic": "gia-dinh",
+      "vi": "mẹ",
+      "ja": "おかあさん",
+      "vi_file": "audio/vi/okaasan.mp3",
+      "ja_file": "audio/ja/okaasan.mp3"
+    },
+    {
+      "id": "otousan",
+      "topic": "gia-dinh",
+      "vi": "bố",
+      "ja": "おとうさん",
+      "vi_file": "audio/vi/otousan.mp3",
+      "ja_file": "audio/ja/otousan.mp3"
+    },
+    {
+      "id": "ojiisan",
+      "topic": "gia-dinh",
+      "vi": "ông",
+      "ja": "おじいさん",
+      "vi_file": "audio/vi/ojiisan.mp3",
+      "ja_file": "audio/ja/ojiisan.mp3"
+    },
+    {
+      "id": "obaasan",
+      "topic": "gia-dinh",
+      "vi": "bà",
+      "ja": "おばあさん",
+      "vi_file": "audio/vi/obaasan.mp3",
+      "ja_file": "audio/ja/obaasan.mp3"
+    },
+    {
+      "id": "oniichan",
+      "topic": "gia-dinh",
+      "vi": "anh",
+      "ja": "おにいちゃん",
+      "vi_file": "audio/vi/oniichan.mp3",
+      "ja_file": "audio/ja/oniichan.mp3"
+    },
+    {
+      "id": "oneechan",
+      "topic": "gia-dinh",
+      "vi": "chị",
+      "ja": "おねえちゃん",
+      "vi_file": "audio/vi/oneechan.mp3",
+      "ja_file": "audio/ja/oneechan.mp3"
+    },
+    {
+      "id": "akachan",
+      "topic": "gia-dinh",
+      "vi": "em bé",
+      "ja": "あかちゃん",
+      "vi_file": "audio/vi/akachan.mp3",
+      "ja_file": "audio/ja/akachan.mp3"
+    },
+    {
+      "id": "tomodachi",
+      "topic": "gia-dinh",
+      "vi": "bạn",
+      "ja": "ともだち",
+      "vi_file": "audio/vi/tomodachi.mp3",
+      "ja_file": "audio/ja/tomodachi.mp3"
+    },
+    {
+      "id": "obachan",
+      "topic": "gia-dinh",
+      "vi": "cô",
+      "ja": "おばちゃん",
+      "vi_file": "audio/vi/obachan.mp3",
+      "ja_file": "audio/ja/obachan.mp3"
+    },
+    {
+      "id": "ojichan",
+      "topic": "gia-dinh",
+      "vi": "chú",
+      "ja": "おじちゃん",
+      "vi_file": "audio/vi/ojichan.mp3",
+      "ja_file": "audio/ja/ojichan.mp3"
+    },
+    {
+      "id": "kazoku",
+      "topic": "gia-dinh",
+      "vi": "gia đình",
+      "ja": "かぞく",
+      "vi_file": "audio/vi/kazoku.mp3",
+      "ja_file": "audio/ja/kazoku.mp3"
+    },
+    {
+      "id": "sensei",
+      "topic": "gia-dinh",
+      "vi": "cô giáo",
+      "ja": "せんせい",
+      "vi_file": "audio/vi/sensei.mp3",
+      "ja_file": "audio/ja/sensei.mp3"
+    },
+    {
+      "id": "gohan",
+      "topic": "do-an",
+      "vi": "cơm",
+      "ja": "ごはん",
+      "vi_file": "audio/vi/gohan.mp3",
+      "ja_file": "audio/ja/gohan.mp3"
+    },
+    {
+      "id": "mizu",
+      "topic": "do-an",
+      "vi": "nước",
+      "ja": "みず",
+      "vi_file": "audio/vi/mizu.mp3",
+      "ja_file": "audio/ja/mizu.mp3"
+    },
+    {
+      "id": "miruku",
+      "topic": "do-an",
+      "vi": "sữa",
+      "ja": "ミルク",
+      "vi_file": "audio/vi/miruku.mp3",
+      "ja_file": "audio/ja/miruku.mp3"
+    },
+    {
+      "id": "banana",
+      "topic": "do-an",
+      "vi": "chuối",
+      "ja": "バナナ",
+      "vi_file": "audio/vi/banana.mp3",
+      "ja_file": "audio/ja/banana.mp3"
+    },
+    {
+      "id": "ringo",
+      "topic": "do-an",
+      "vi": "táo",
+      "ja": "りんご",
+      "vi_file": "audio/vi/ringo.mp3",
+      "ja_file": "audio/ja/ringo.mp3"
+    },
+    {
+      "id": "pan",
+      "topic": "do-an",
+      "vi": "bánh mì",
+      "ja": "パン",
+      "vi_file": "audio/vi/pan.mp3",
+      "ja_file": "audio/ja/pan.mp3"
+    },
+    {
+      "id": "tamago",
+      "topic": "do-an",
+      "vi": "trứng",
+      "ja": "たまご",
+      "vi_file": "audio/vi/tamago.mp3",
+      "ja_file": "audio/ja/tamago.mp3"
+    },
+    {
+      "id": "yasai",
+      "topic": "do-an",
+      "vi": "rau",
+      "ja": "やさい",
+      "vi_file": "audio/vi/yasai.mp3",
+      "ja_file": "audio/ja/yasai.mp3"
+    },
+    {
+      "id": "onigiri",
+      "topic": "do-an",
+      "vi": "cơm nắm",
+      "ja": "おにぎり",
+      "vi_file": "audio/vi/onigiri.mp3",
+      "ja_file": "audio/ja/onigiri.mp3"
+    },
+    {
+      "id": "okashi",
+      "topic": "do-an",
+      "vi": "bánh kẹo",
+      "ja": "おかし",
+      "vi_file": "audio/vi/okashi.mp3",
+      "ja_file": "audio/ja/okashi.mp3"
+    },
+    {
+      "id": "juusu",
+      "topic": "do-an",
+      "vi": "nước trái cây",
+      "ja": "ジュース",
+      "vi_file": "audio/vi/juusu.mp3",
+      "ja_file": "audio/ja/juusu.mp3"
+    },
+    {
+      "id": "misoshiru",
+      "topic": "do-an",
+      "vi": "canh miso",
+      "ja": "みそしる",
+      "vi_file": "audio/vi/misoshiru.mp3",
+      "ja_file": "audio/ja/misoshiru.mp3"
+    },
+    {
+      "id": "ichigo",
+      "topic": "do-an",
+      "vi": "dâu tây",
+      "ja": "いちご",
+      "vi_file": "audio/vi/ichigo.mp3",
+      "ja_file": "audio/ja/ichigo.mp3"
+    },
+    {
+      "id": "inu",
+      "topic": "dong-vat",
+      "vi": "con chó",
+      "ja": "いぬ",
+      "vi_file": "audio/vi/inu.mp3",
+      "ja_file": "audio/ja/inu.mp3"
+    },
+    {
+      "id": "neko",
+      "topic": "dong-vat",
+      "vi": "con mèo",
+      "ja": "ねこ",
+      "vi_file": "audio/vi/neko.mp3",
+      "ja_file": "audio/ja/neko.mp3"
+    },
+    {
+      "id": "usagi",
+      "topic": "dong-vat",
+      "vi": "con thỏ",
+      "ja": "うさぎ",
+      "vi_file": "audio/vi/usagi.mp3",
+      "ja_file": "audio/ja/usagi.mp3"
+    },
+    {
+      "id": "tori",
+      "topic": "dong-vat",
+      "vi": "con chim",
+      "ja": "とり",
+      "vi_file": "audio/vi/tori.mp3",
+      "ja_file": "audio/ja/tori.mp3"
+    },
+    {
+      "id": "sakana",
+      "topic": "dong-vat",
+      "vi": "con cá",
+      "ja": "さかな",
+      "vi_file": "audio/vi/sakana.mp3",
+      "ja_file": "audio/ja/sakana.mp3"
+    },
+    {
+      "id": "uma",
+      "topic": "dong-vat",
+      "vi": "con ngựa",
+      "ja": "うま",
+      "vi_file": "audio/vi/uma.mp3",
+      "ja_file": "audio/ja/uma.mp3"
+    },
+    {
+      "id": "ushi",
+      "topic": "dong-vat",
+      "vi": "con bò",
+      "ja": "うし",
+      "vi_file": "audio/vi/ushi.mp3",
+      "ja_file": "audio/ja/ushi.mp3"
+    },
+    {
+      "id": "buta",
+      "topic": "dong-vat",
+      "vi": "con heo",
+      "ja": "ぶた",
+      "vi_file": "audio/vi/buta.mp3",
+      "ja_file": "audio/ja/buta.mp3"
+    },
+    {
+      "id": "niwatori",
+      "topic": "dong-vat",
+      "vi": "con gà",
+      "ja": "にわとり",
+      "vi_file": "audio/vi/niwatori.mp3",
+      "ja_file": "audio/ja/niwatori.mp3"
+    },
+    {
+      "id": "kuma",
+      "topic": "dong-vat",
+      "vi": "con gấu",
+      "ja": "くま",
+      "vi_file": "audio/vi/kuma.mp3",
+      "ja_file": "audio/ja/kuma.mp3"
+    },
+    {
+      "id": "zou",
+      "topic": "dong-vat",
+      "vi": "con voi",
+      "ja": "ぞう",
+      "vi_file": "audio/vi/zou.mp3",
+      "ja_file": "audio/ja/zou.mp3"
+    },
+    {
+      "id": "saru",
+      "topic": "dong-vat",
+      "vi": "con khỉ",
+      "ja": "さる",
+      "vi_file": "audio/vi/saru.mp3",
+      "ja_file": "audio/ja/saru.mp3"
+    },
+    {
+      "id": "kaeru",
+      "topic": "dong-vat",
+      "vi": "con ếch",
+      "ja": "かえる",
+      "vi_file": "audio/vi/kaeru.mp3",
+      "ja_file": "audio/ja/kaeru.mp3"
+    },
+    {
+      "id": "choucho",
+      "topic": "dong-vat",
+      "vi": "con bướm",
+      "ja": "ちょうちょ",
+      "vi_file": "audio/vi/choucho.mp3",
+      "ja_file": "audio/ja/choucho.mp3"
+    },
+    {
+      "id": "te",
+      "topic": "co-the",
+      "vi": "tay",
+      "ja": "て",
+      "vi_file": "audio/vi/te.mp3",
+      "ja_file": "audio/ja/te.mp3"
+    },
+    {
+      "id": "ashi",
+      "topic": "co-the",
+      "vi": "chân",
+      "ja": "あし",
+      "vi_file": "audio/vi/ashi.mp3",
+      "ja_file": "audio/ja/ashi.mp3"
+    },
+    {
+      "id": "me",
+      "topic": "co-the",
+      "vi": "mắt",
+      "ja": "め",
+      "vi_file": "audio/vi/me.mp3",
+      "ja_file": "audio/ja/me.mp3"
+    },
+    {
+      "id": "mimi",
+      "topic": "co-the",
+      "vi": "tai",
+      "ja": "みみ",
+      "vi_file": "audio/vi/mimi.mp3",
+      "ja_file": "audio/ja/mimi.mp3"
+    },
+    {
+      "id": "kuchi",
+      "topic": "co-the",
+      "vi": "miệng",
+      "ja": "くち",
+      "vi_file": "audio/vi/kuchi.mp3",
+      "ja_file": "audio/ja/kuchi.mp3"
+    },
+    {
+      "id": "ohana",
+      "topic": "co-the",
+      "vi": "mũi",
+      "ja": "おはな",
+      "vi_file": "audio/vi/ohana.mp3",
+      "ja_file": "audio/ja/ohana.mp3"
+    },
+    {
+      "id": "atama",
+      "topic": "co-the",
+      "vi": "đầu",
+      "ja": "あたま",
+      "vi_file": "audio/vi/atama.mp3",
+      "ja_file": "audio/ja/atama.mp3"
+    },
+    {
+      "id": "kami",
+      "topic": "co-the",
+      "vi": "tóc",
+      "ja": "かみ",
+      "vi_file": "audio/vi/kami.mp3",
+      "ja_file": "audio/ja/kami.mp3"
+    },
+    {
+      "id": "onaka",
+      "topic": "co-the",
+      "vi": "bụng",
+      "ja": "おなか",
+      "vi_file": "audio/vi/onaka.mp3",
+      "ja_file": "audio/ja/onaka.mp3"
+    },
+    {
+      "id": "ha",
+      "topic": "co-the",
+      "vi": "răng",
+      "ja": "は",
+      "vi_file": "audio/vi/ha.mp3",
+      "ja_file": "audio/ja/ha.mp3"
+    },
+    {
+      "id": "yubi",
+      "topic": "co-the",
+      "vi": "ngón tay",
+      "ja": "ゆび",
+      "vi_file": "audio/vi/yubi.mp3",
+      "ja_file": "audio/ja/yubi.mp3"
+    },
+    {
+      "id": "hiza",
+      "topic": "co-the",
+      "vi": "đầu gối",
+      "ja": "ひざ",
+      "vi_file": "audio/vi/hiza.mp3",
+      "ja_file": "audio/ja/hiza.mp3"
+    },
+    {
+      "id": "ohayou",
+      "topic": "sinh-hoat",
+      "vi": "chào buổi sáng",
+      "ja": "おはよう",
+      "vi_file": "audio/vi/ohayou.mp3",
+      "ja_file": "audio/ja/ohayou.mp3"
+    },
+    {
+      "id": "konnichiwa",
+      "topic": "sinh-hoat",
+      "vi": "xin chào",
+      "ja": "こんにちは",
+      "vi_file": "audio/vi/konnichiwa.mp3",
+      "ja_file": "audio/ja/konnichiwa.mp3"
+    },
+    {
+      "id": "itadakimasu",
+      "topic": "sinh-hoat",
+      "vi": "mời ăn",
+      "ja": "いただきます",
+      "vi_file": "audio/vi/itadakimasu.mp3",
+      "ja_file": "audio/ja/itadakimasu.mp3"
+    },
+    {
+      "id": "baibai",
+      "topic": "sinh-hoat",
+      "vi": "tạm biệt",
+      "ja": "ばいばい",
+      "vi_file": "audio/vi/baibai.mp3",
+      "ja_file": "audio/ja/baibai.mp3"
+    },
+    {
+      "id": "nenne",
+      "topic": "sinh-hoat",
+      "vi": "đi ngủ",
+      "ja": "ねんね",
+      "vi_file": "audio/vi/nenne.mp3",
+      "ja_file": "audio/ja/nenne.mp3"
+    },
+    {
+      "id": "oyasumi",
+      "topic": "sinh-hoat",
+      "vi": "chúc ngủ ngon",
+      "ja": "おやすみ",
+      "vi_file": "audio/vi/oyasumi.mp3",
+      "ja_file": "audio/ja/oyasumi.mp3"
+    },
+    {
+      "id": "hamigaki",
+      "topic": "sinh-hoat",
+      "vi": "đánh răng",
+      "ja": "はみがき",
+      "vi_file": "audio/vi/hamigaki.mp3",
+      "ja_file": "audio/ja/hamigaki.mp3"
+    },
+    {
+      "id": "ofuro",
+      "topic": "sinh-hoat",
+      "vi": "tắm",
+      "ja": "おふろ",
+      "vi_file": "audio/vi/ofuro.mp3",
+      "ja_file": "audio/ja/ofuro.mp3"
+    },
+    {
+      "id": "toire",
+      "topic": "sinh-hoat",
+      "vi": "nhà vệ sinh",
+      "ja": "トイレ",
+      "vi_file": "audio/vi/toire.mp3",
+      "ja_file": "audio/ja/toire.mp3"
+    },
+    {
+      "id": "arigatou",
+      "topic": "sinh-hoat",
+      "vi": "cảm ơn",
+      "ja": "ありがとう",
+      "vi_file": "audio/vi/arigatou.mp3",
+      "ja_file": "audio/ja/arigatou.mp3"
+    },
+    {
+      "id": "gomenne",
+      "topic": "sinh-hoat",
+      "vi": "xin lỗi",
+      "ja": "ごめんね",
+      "vi_file": "audio/vi/gomenne.mp3",
+      "ja_file": "audio/ja/gomenne.mp3"
+    },
+    {
+      "id": "oishii",
+      "topic": "sinh-hoat",
+      "vi": "ngon quá",
+      "ja": "おいしい",
+      "vi_file": "audio/vi/oishii.mp3",
+      "ja_file": "audio/ja/oishii.mp3"
+    },
+    {
+      "id": "fuku",
+      "topic": "sinh-hoat",
+      "vi": "quần áo",
+      "ja": "ふく",
+      "vi_file": "audio/vi/fuku.mp3",
+      "ja_file": "audio/ja/fuku.mp3"
+    }
+  ]
+}
